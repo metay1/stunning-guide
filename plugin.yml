@@ -1,0 +1,14 @@
+name: GodMace
+version: 1.0.0
+main: dev.godmace.GodMacePlugin
+api-version: '1.21'
+description: Булава, которая растёт за убийства игроков до Булавы бога.
+commands:
+  mace:
+    description: Команды булавы (для админов)
+    usage: /mace give | /mace setlevel <1-9>
+    permission: godmace.admin
+permissions:
+  godmace.admin:
+    description: Доступ к командам /mace
+    default: op
